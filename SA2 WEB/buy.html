@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sony WH-1000XM5 — Buy Now</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">SONY <span>ELECTRONICS</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="buy.html" class="nav-btn active">Buy Now</a>
+  </nav>
+
+  <!-- PAGE BANNER -->
+  <div class="page-banner">
+    <h1>Buy the <span>WH-1000XM5</span></h1>
+    <p>Available on official Sony store and major retailers. Free shipping on all orders.</p>
+  </div>
+
+  <!-- PRICING -->
+  <section id="buy-main">
+    <span class="section-label">Pricing</span>
+    <h2 class="section-title">Get Yours Today</h2>
+    <p class="section-desc">Click any button below to go directly to the official retailer and purchase.</p>
+
+    <div class="pricing-card">
+      <div class="pricing-name">Sony WH-1000XM5</div>
+      <div class="pricing-price"><sup>$</sup>299.99</div>
+      <div class="pricing-note">Free Shipping · 30-Day Returns · 1-Year Warranty</div>
+      <ul class="includes-list">
+        <li>WH-1000XM5 Headphones</li>
+        <li>Premium Carrying Case</li>
+        <li>USB-C Charging Cable</li>
+        <li>3.5mm Audio Cable</li>
+        <li>Sony Sound Connect App (Free)</li>
+        <li>1-Year Sony Manufacturer Warranty</li>
+      </ul>
+      <div class="store-buttons">
+        <a href="https://electronics.sony.com/audio/headphones/headband/p/wh1000xm5-b" target="_blank" class="btn-store btn-sony">
+          🛍️ Buy on Sony.com (Official)
+        </a>
+        <a href="https://www.amazon.com/dp/B09XS7JWHH" target="_blank" class="btn-store btn-amazon">
+          📦 Buy on Amazon
+        </a>
+        <a href="https://www.bestbuy.com/site/sony-wh-1000xm5/6505727.p" target="_blank" class="btn-store btn-bestbuy">
+          🏬 Buy on Best Buy
+        </a>
+      </div>
+      <p class="store-note">* Prices may vary by retailer. Click to see current pricing.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <span class="section-label">Got Questions?</span>
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What is included in the box? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          The box includes: WH-1000XM5 headphones, a premium carrying case, a USB-C charging cable, a 3.5mm audio cable, and documentation.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How long does the battery last? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          Up to 30 hours with ANC on, and up to 40 hours with ANC off. A 3-minute quick charge via USB-C gives you 3 hours of playback.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Does it work with iPhone and Android? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          Yes! The WH-1000XM5 works with both iPhone and Android. Android users also get LDAC support for higher quality wireless audio.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What is the return policy? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          Sony offers a 30-day return policy on purchases from their official store. Amazon and Best Buy may have different policies — check their websites for details.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What colors are available? <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          The WH-1000XM5 is available in Black, Silver, Midnight Blue, and Smoky Pink. Availability may vary by retailer.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <a href="index.html" class="logo">SONY <span>ELECTRONICS</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="buy.html">Buy</a></li>
+    </ul>
+    <p>© 2025 Sony Electronics. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
